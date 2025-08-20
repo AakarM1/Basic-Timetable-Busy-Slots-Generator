@@ -1,0 +1,6 @@
+.venv/
+Year_Timetables/
+Professor_Timetables/
+Lab_Timetables/
+*.pdf
+*.csv
